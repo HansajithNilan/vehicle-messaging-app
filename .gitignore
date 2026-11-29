@@ -3,3 +3,7 @@
 
 # macOS metadata
 .DS_Store
+
+# Local Firebase configuration
+# Download this file from Firebase Console for local iOS builds.
+/ios/Runner/GoogleService-Info.plist
