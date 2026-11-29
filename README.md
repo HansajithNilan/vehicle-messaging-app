@@ -6,6 +6,41 @@ My Drive is a cross-platform vehicle messaging application built with Flutter. I
 
 The application provides a simple onboarding experience, securely authenticates users with Firebase, stores vehicle profiles in Cloud Firestore, and offers quick, polite message templates for common situations between drivers.
 
+## App Screenshots
+
+<table>
+  <tr>
+    <td align="center"><strong>Welcome</strong></td>
+    <td align="center"><strong>Sign-up Options</strong></td>
+    <td align="center"><strong>Registration</strong></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/IMG_6473.PNG" alt="My Drive welcome screen" width="260"></td>
+    <td><img src="screenshots/IMG_6474.PNG" alt="My Drive sign-up options" width="260"></td>
+    <td><img src="screenshots/IMG_6475.PNG" alt="Vehicle registration entry screen" width="260"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Vehicle Confirmation</strong></td>
+    <td align="center"><strong>Getting Started</strong></td>
+    <td align="center"><strong>Home</strong></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/IMG_6476.PNG" alt="Vehicle details confirmation screen" width="260"></td>
+    <td><img src="screenshots/IMG_6477.PNG" alt="My Drive getting started screen" width="260"></td>
+    <td><img src="screenshots/IMG_6478.PNG" alt="My Drive home screen" width="260"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Messages</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/IMG_6479.PNG" alt="My Drive messages screen" width="260"></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 ## Features
 
 - Email and password authentication
